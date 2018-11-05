@@ -2,6 +2,7 @@
 - make 
 - golang
 - ibus
+
 Với Debian/Ubuntu:
 ```bash
 sudo apt install ibus make golang
