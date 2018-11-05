@@ -7,7 +7,7 @@ Với Debian/Ubuntu:
 ```bash
 sudo apt install ibus make golang
 ```
-Với Fedora, CentOS, ...
+Với Fedora, CentOS,...
 ```bash
 sudo yum install ibus make go
 ```
