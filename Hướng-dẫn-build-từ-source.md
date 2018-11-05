@@ -1,7 +1,7 @@
 1. Cài đặt các gói phụ thuộc
-```bash
-sudo apt install make golang
-```
+- make 
+- golang
+- ibus
 2. Download mã nguồn
 ```bash
 https://github.com/BambooEngine/ibus-bamboo/archive/master.zip
@@ -16,5 +16,10 @@ git clone https://github.com/BambooEngine/ibus-bamboo.git
 ```
 4. Restart ibus
 ```bash
+ibus restart
+```
+Gỡ cài đặt:
+```bash
+sudo make uninstall
 ibus restart
 ```
