@@ -2,6 +2,14 @@
 - make 
 - golang
 - ibus
+Với Debian/Ubuntu:
+```bash
+sudo apt install ibus make golang
+```
+Với Fedora, CentOS, ...
+```bash
+sudo yum install ibus make go
+```
 2. Download mã nguồn
 ```bash
 https://github.com/BambooEngine/ibus-bamboo/archive/master.zip
