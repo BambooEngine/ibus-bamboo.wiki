@@ -26,8 +26,6 @@ sudo apt-get install ibus-bamboo
 ibus restart
 ```
 
-*Hướng dẫn cài đặt từ mã nguồn: [wiki](https://github.com/BambooEngine/ibus-bamboo/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-build-t%E1%BB%AB-source)*
-
 ### Gỡ bỏ
 ```
 sudo apt remove ibus-bamboo
