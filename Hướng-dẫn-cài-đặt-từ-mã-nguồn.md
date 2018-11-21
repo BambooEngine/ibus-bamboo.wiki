@@ -14,7 +14,7 @@ sudo apt install ibus make golang libx11-dev
 # Fedora, CentOS,...
 sudo yum install ibus make go libX11-devel
 ```
-2. Download mã nguồn
+2. Download
 ```bash
 wget https://github.com/BambooEngine/ibus-bamboo/archive/master.zip
 
