@@ -16,7 +16,7 @@ sudo yum install ibus make go libX11-devel
 ```
 2. Download
 ```bash
-wget https://github.com/BambooEngine/ibus-bamboo/archive/master.zip
+wget https://github.com/BambooEngine/ibus-bamboo/archive/master.zip -O ibus-bamboo.zip
 
 # hoặc clone từ github:
 git clone https://github.com/BambooEngine/ibus-bamboo.git
