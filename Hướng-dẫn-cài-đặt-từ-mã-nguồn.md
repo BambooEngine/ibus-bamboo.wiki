@@ -1,6 +1,3 @@
-Hướng dẫn cài đặt từ mã nguồn
-======
-
 1. Cài đặt các gói phụ thuộc
 - make 
 - golang
