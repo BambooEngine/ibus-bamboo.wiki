@@ -23,6 +23,7 @@ git clone https://github.com/BambooEngine/ibus-bamboo.git
 ```
 3. Build & install
 ```bash
+cd ibus-bamboo
 sudo make install
 
 # Restart ibus
