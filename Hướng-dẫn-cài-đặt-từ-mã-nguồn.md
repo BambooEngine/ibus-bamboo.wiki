@@ -1,15 +1,14 @@
 1. Cài đặt các gói phụ thuộc
 - make 
 - golang
-- ibus
 - libx11-dev
 
 ```bash
 # Debian/Ubuntu:
-sudo apt install ibus make golang libx11-dev
+sudo apt install make golang libx11-dev
 
 # Fedora, CentOS,...
-sudo yum install ibus make go libX11-devel
+sudo yum install make go libX11-devel
 ```
 2. Download
 ```bash
