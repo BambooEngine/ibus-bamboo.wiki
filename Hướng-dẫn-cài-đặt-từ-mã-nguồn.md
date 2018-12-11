@@ -2,13 +2,14 @@
 - make 
 - golang
 - libx11-dev
+- libxt-dev
 
 ```bash
 # Debian/Ubuntu:
-sudo apt install make golang libx11-dev
+sudo apt install make golang libx11-dev libxt-dev
 
 # Fedora, CentOS,...
-sudo yum install make go libX11-devel
+sudo yum install make go libX11-devel libxt-devel
 ```
 2. Download
 ```bash
