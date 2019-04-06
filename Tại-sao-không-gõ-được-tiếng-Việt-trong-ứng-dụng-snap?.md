@@ -1,0 +1,1 @@
+Hiện tại ibus đã có thể hoạt động với các ứng dụng snap (https://forum.snapcraft.io/t/cant-use-input-method-in-snap-apps/4712), tuy nhiên một vài ứng dụng chưa được cập nhật bản vá nên chưa thể gõ được. Cách khắc phục tạm thời là cài đặt ứng dụng đó qua apt (hoặc file .deb hoặc build trực tiếp từ mã nguồn) và báo lỗi cho tác giả ứng dụng đó.
