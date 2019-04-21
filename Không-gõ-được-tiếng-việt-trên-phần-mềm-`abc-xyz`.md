@@ -15,7 +15,7 @@ Nếu vấn đề vẫn chưa được xử lý, xem tiếp bước sau.
 Hiểu một cách nôm na, trong linux có những biến môi trường mà sẽ quyết định các phần mềm sẽ hoạt động như thế nào. Một số biến môi trường sẽ quyến định rằng input method server nào sẽ được dùng. Để kiểm tra những biến môi trường đó các bạn chạy.
 
 ```sh
-env | grep "IM_MODULE\|XMODIFERS"
+env | grep "IM_MODULE\|XMODIFIERS"
 ```
 
 Kết quả trả về sẽ có **dạng** kiểu như:
