@@ -9,6 +9,8 @@ ibus-setup
 
 Nếu `ibus` chưa được khởi động thì sẽ có một bảng hiện ra hỏi rằng bạn muốn bật `ibus` không, hãy chọn `yes`. Sau khi `ibus` khởi động, chuyển sang engine `Vietnamese - Bamboo` để có thể gõ tiếng Việt. 
 
+**Lưu ý:** Bạn cần tắt đi và khởi động lại chương trình đang chạy để `ibus` có hiệu lực
+
 Nếu vấn đề vẫn chưa được xử lý, xem tiếp bước sau.
 
 ### Kiểm tra biến môi trường (cái này thường hay gặp nhất)
