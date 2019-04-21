@@ -1,0 +1,54 @@
+Bạn đã cài đặt `ibus-bamboo` nhưng có vẻ như không gõ tiếng Việt? Hãy thực hiện một số bước test dưới đây.
+
+### Kiểm tra xem bạn đã khởi động ibus chưa
+Để thực hiện việc này bạn chỉ cần chạy lệnh sau
+
+```sh
+ibus-setup
+```
+
+Nếu `ibus` chưa được khởi động thì sẽ có một bảng hiện ra hỏi rằng bạn muốn bật `ibus` không, hãy chọn `yes`. Sau khi `ibus` khởi động, chuyển sang engine `Vietnamese - Bamboo` để có thể gõ tiếng Việt. 
+
+Nếu vấn đề vẫn chưa được xử lý, xem tiếp bước sau.
+
+### Kiểm tra biến môi trường (cái này thường hay gặp nhất)
+Hiểu một cách nôm na, trong linux có những biến môi trường mà sẽ quyết định các phần mềm sẽ hoạt động như thế nào. Một số biến môi trường sẽ quyến định rằng input method server nào sẽ được dùng. Để kiểm tra những biến môi trường đó các bạn chạy.
+
+```sh
+env | grep "IM_MODULE\|XMODIFERS"
+```
+
+Kết quả trả về sẽ có **dạng** kiểu như:
+```sh
+GTK_IM_MODULE=ibus
+QT_IM_MODULE=xim
+XMODIFIERS=@im=xim
+QT4_IM_MODULE=xim
+CLUTTER_IM_MODULE=xim
+```
+
+Việc cài đặt biến môi trường là để đảm bảo các phần mềm khác sẽ sử dụng ibus. Để cài đặt các bạn thêm những dòng sau vào trong file `~/.bashrc` và `~/.profile`
+
+```sh
+export GTK_IM_MODULE=ibus
+export QT_IM_MODULE=ibus
+export XMODIFIERS=@im=ibus
+# Dành cho những phần mềm dựa trên qt4
+export QT4_IM_MODULE=ibus
+# Dành cho những phần mềm dùng thư viện đồ họa clutter
+export CLUTTER_IM_MODULE=ibus
+```
+
+Việc cài đặt trên chỉ có hiệu lực cho người dùng hiện tại, nếu muốn cài đặt cho toàn bộ hệ thống hãy để những dòng trên vào file `/etc/bash.bashrc` và `/etc/profile`. 
+
+Sau khi thực hiện thay đổi, bạn cần thoát đăng nhập và vào lại để thay đổi có hiệu lực. Nếu bạn chạy phần mềm từ terminal thì thay đổi sẽ có hiệu lực ngay lập tức đối với các terminal mới mở.
+
+**Lưu ý:** 
+- Nếu bạn dùng shell khác như `zsh` thì thay vì `.bashrc`, hãy thêm vào `.zshrc`. Tương tự với `fish` hay những shell khác.
+- Nếu setup như trên không được, bạn có thể thử chạy `ibus-daemon -rdx` (chạy ibus xim server).
+- File `.profile` có hiệu lực cho các phần mềm được khởi chạy từ desktop environment (menu, launcher, bar, v.v...), còn file `.bashrc` có hiệu lực cho phần mềm chạy từ terminal
+
+*Tham khảo thêm tại [wiki về ibus của Arch Linux](https://wiki.archlinux.org/index.php/IBus#Initial_setup)*
+
+### Làm hết các bước trên vẫn không gõ được tiếng Việt?
+Bạn có thể báo lỗi [tại đây](https://github.com/BambooEngine/ibus-bamboo/issues)
