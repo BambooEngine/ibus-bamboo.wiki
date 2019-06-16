@@ -1,5 +1,4 @@
 * [README]()
-* [Cài đặt từ OpenBuildService](https://software.opensuse.org//download.html?project=home%3Alamlng&package=ibus-bamboo)
 * [Hướng dẫn cài đặt từ mã nguồn](Hướng-dẫn-cài-đặt-từ-mã-nguồn)
 * [Hướng dẫn căn bản làm bộ gõ Tiếng Việt](Hướng-dẫn-căn-bản-làm-bộ-gõ-Tiếng-Việt)
 * [Các vấn đề thường gặp](Các-vấn-đề-thường-gặp)
