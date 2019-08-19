@@ -1,4 +1,4 @@
-* [README]()
+* [README](https://github.com/BambooEngine/ibus-bamboo/wiki)
 * [Hướng dẫn cài đặt từ mã nguồn](Hướng-dẫn-cài-đặt-từ-mã-nguồn)
 * [Hướng dẫn căn bản làm bộ gõ Tiếng Việt](Hướng-dẫn-căn-bản-làm-bộ-gõ-Tiếng-Việt)
 * [Các vấn đề thường gặp](Các-vấn-đề-thường-gặp)
