@@ -13,6 +13,11 @@ Nếu `ibus` chưa được khởi động thì sẽ có một bảng hiện ra 
 
 Nếu vấn đề vẫn chưa được xử lý, xem tiếp bước sau.
 
+### Thử chuyển sang chế độ gõ khác
+Điểm khác biệt giữa `ibus-bamboo` và các bộ gõ khác là `ibus-bamboo` cung cấp nhiều chế độ gõ khác nhau (tránh nhầm lẫn **chế độ gõ** với **kiểu gõ**, các kiểu gõ bao gồm `telex`, `vni`, ...). Một số phần mềm có thể hoạt động tốt ở chế độ gõ này nhưng không hoạt động trong chế độ gõ khác.\
+Để chuyển đổi giữa các chế độ gõ, chỉ cần nhấn vào một khung nhập liệu (một cái hộp để nhập văn bản) nào đó, sau đó nhấn tổ hợp <kbd>Shift</kbd>+<kbd>~</kbd>, một bảng với những chế độ gõ hiện có sẽ xuất hiện, bạn chỉ cần nhấn phím số tương ứng để lựa chọn.
+![](https://user-images.githubusercontent.com/26364140/61837037-28e23780-aead-11e9-9012-7e5a3499b0ec.png)
+
 ### Kiểm tra biến môi trường (cái này thường hay gặp nhất)
 Hiểu một cách nôm na, trong linux có những biến môi trường mà sẽ quyết định các phần mềm sẽ hoạt động như thế nào. Một số biến môi trường sẽ quyến định rằng input method server nào sẽ được dùng. Để kiểm tra những biến môi trường đó các bạn chạy.
 
