@@ -20,7 +20,7 @@ Nếu vấn đề vẫn chưa được xử lý, xem tiếp bước sau.
 Để chuyển đổi giữa các chế độ gõ, chỉ cần nhấn vào một khung nhập liệu (một cái hộp để nhập văn bản) nào đó, sau đó nhấn tổ hợp <kbd>Shift</kbd>+<kbd>~</kbd>, một bảng với những chế độ gõ hiện có sẽ xuất hiện, bạn chỉ cần nhấn phím số tương ứng để lựa chọn.
 ![](https://user-images.githubusercontent.com/26364140/61837037-28e23780-aead-11e9-9012-7e5a3499b0ec.png)
 
-### Kiểm tra biến môi trường (cái này thường hay gặp nhất)
+### Kiểm tra biến môi trường
 Hiểu một cách nôm na, trong linux có những biến môi trường mà sẽ quyết định các phần mềm sẽ hoạt động như thế nào. Một số biến môi trường sẽ quyến định rằng input method server nào sẽ được dùng. Để kiểm tra những biến môi trường đó các bạn chạy.
 
 ```sh
