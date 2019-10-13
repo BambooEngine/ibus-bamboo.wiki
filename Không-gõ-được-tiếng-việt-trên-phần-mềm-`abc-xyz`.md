@@ -13,7 +13,7 @@ Nếu `ibus` chưa được khởi động thì sẽ có một bảng hiện ra 
 
 Nếu vấn đề vẫn chưa được xử lý, xem tiếp bước sau.
 
-### Thử chuyển sang chế độ gõ khác
+### Chuyển sang chế độ gõ khác
 Điểm khác biệt giữa `ibus-bamboo` và các bộ gõ khác là `ibus-bamboo` cung cấp nhiều chế độ gõ khác nhau (tránh nhầm lẫn **chế độ gõ** với **kiểu gõ**, các kiểu gõ bao gồm `telex`, `vni`, ...). Một số phần mềm có thể hoạt động tốt ở chế độ gõ này nhưng không hoạt động trong chế độ gõ khác.
 
 
