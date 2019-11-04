@@ -2,4 +2,4 @@ Nguyên nhân là do một bug khá lâu đời của sublime text (https://foru
 
 Tuy nhiên nếu bạn cài xubuntu thì vẫn gõ được bình thường với sublime text.
 
-# Edit: Hiện tại các bạn có thể gõ được trên Sublime Text bằng chế độ gõ thứ 3 hoặc thứ 4!
+Hiện tại các bạn có thể gõ được trên Sublime Text bằng chế độ gõ thứ 3 hoặc thứ 4!
