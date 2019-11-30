@@ -55,7 +55,7 @@ Sau khi thực hiện thay đổi, bạn cần thoát đăng nhập và vào l�
 **Lưu ý:** 
 - Nếu bạn dùng shell khác như `zsh` thì thay vì `.bashrc`, hãy thêm vào `.zshrc`. Tương tự với `fish` hay những shell khác.
 - Nếu setup như trên không được, bạn có thể thử chạy `ibus-daemon -rdx` (chạy ibus xim server).
-- File `.profile` có hiệu lực cho các phần mềm được khởi chạy từ desktop environment (menu, launcher, bar, v.v...), còn file `.bashrc` có hiệu lực cho phần mềm chạy từ terminal
+- File `.profile` được thực thi khi bạn login vào hệ thống, còn file `.bashrc` được thực thi mỗi khi bạn mở terminal và chỉ có hiệu lực trong terminal đó.
 
 *Tham khảo thêm tại [wiki về ibus của Arch Linux](https://wiki.archlinux.org/index.php/IBus#Initial_setup)*
 
