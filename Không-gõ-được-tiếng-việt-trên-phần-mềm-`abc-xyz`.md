@@ -52,12 +52,42 @@ Việc cài đặt trên chỉ có hiệu lực cho người dùng hiện tại,
 
 Sau khi thực hiện thay đổi, bạn cần thoát đăng nhập và vào lại để thay đổi có hiệu lực. Nếu bạn chạy phần mềm từ terminal thì thay đổi sẽ có hiệu lực ngay lập tức đối với các terminal mới mở.
 
+
 **Lưu ý:** 
 - Nếu bạn dùng shell khác như `zsh` thì thay vì `.bashrc`, hãy thêm vào `.zshrc`. Tương tự với `fish` hay những shell khác.
 - Nếu setup như trên không được, bạn có thể thử chạy `ibus-daemon -rdx` (chạy ibus xim server).
 - File `.profile` được thực thi khi bạn login vào hệ thống, còn file `.bashrc` được thực thi mỗi khi bạn mở terminal và chỉ có hiệu lực trong terminal đó.
 
-*Tham khảo thêm tại [wiki về ibus của Arch Linux](https://wiki.archlinux.org/index.php/IBus#Initial_setup)*
-
 ### Làm hết các bước trên vẫn không gõ được tiếng Việt?
-Bạn có thể báo lỗi [tại đây](https://github.com/BambooEngine/ibus-bamboo/issues)
+
+Nếu bạn vẫn chưa thể gõ trên một số ứng dụng, hãy thực hiện các bước dưới đây.
+
+1. Đặt biến `XMODIFERS` như sau (nếu bạn mở 1 terminal mới hay chạy 1 shell mới sau khi chạy bước này thì phải chạy lại nhé)
+```shell
+export XMODIFERS=@im=ibus
+```
+2. Chạy lại `ibus-daemon` với tùy chọn sau:
+```sh
+ibus-daemon -rdx
+```
+3. Thay đổi thử các biến khác thành `ibus` hoặc `xim` xem ibus có hoạt động trên chương trình mà bạn dùng hay không, nhưng phải giữ nguyên biến `XMODIFERS`. Ví dụ, mình gặp vấn đề không gõ được trên `chromium` với `teams`. Do cả 2 ứng dụng trên dùng `chromium` và dùng GTK, mình sẽ thử trên terminal như sau:
+```shell
+GTK_IM_MODULE=ibus chromium # không gõ được tiếng việt với cửa sổ chromium mới hiện lên
+# Nhấn Ctrl + C trên terminal để ngắt
+GTK_IM_MODULE=xim # gõ được tiếng Việt
+```
+4. Sau khi thấy rằng việc thay đổi có hiệu lực, bạn thực hiện ghi lại các config vào trong file.
+```sh
+export GTK_IM_MODULE=xim # đổi thành xim
+export QT_IM_MODULE=ibus
+export XMODIFIERS=@im=ibus
+# Dành cho những phần mềm dựa trên qt4
+export QT4_IM_MODULE=ibus
+# Dành cho những phần mềm dùng thư viện đồ họa clutter
+export CLUTTER_IM_MODULE=ibus
+```
+5. Logout và login trở lại
+
+Vấn đề biến môi trường thực chất là vấn đề của `ibus`, bạn có thể xem thêm tại [wiki về ibus của Arch Linux](https://wiki.archlinux.org/index.php/IBus#Initial_setup)*.
+
+Nếu bạn gặp một lỗi khác mà `ibus-bamboo` gây ra, hãy báo lỗi [tại đây](https://github.com/BambooEngine/ibus-bamboo/issues)
