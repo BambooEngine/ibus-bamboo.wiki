@@ -36,7 +36,7 @@ QT4_IM_MODULE=xim
 CLUTTER_IM_MODULE=xim
 ```
 
-Việc cài đặt biến môi trường là để đảm bảo các phần mềm khác sẽ sử dụng ibus. Để cài đặt các bạn thêm những dòng sau vào trong file `~/.bashrc` và `~/.profile`
+Việc cài đặt biến môi trường là để đảm bảo các phần mềm khác sẽ sử dụng ibus. Để cài đặt các bạn thêm những dòng sau vào trong file `~/.bashrc` và `~/.xprofile`
 
 ```sh
 export GTK_IM_MODULE=ibus
