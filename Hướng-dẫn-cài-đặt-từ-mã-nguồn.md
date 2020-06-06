@@ -10,6 +10,10 @@ sudo apt install make golang libx11-dev libxtst-dev
 
 # Fedora, CentOS,...
 sudo yum install make go libX11-devel libXtst-devel
+
+# openSUSE Tumbleweed
+sudo zypper install make go libX11-devel libXtst-devel
+
 ```
 2. Download
 ```bash
