@@ -18,6 +18,7 @@ sudo zypper install make go libX11-devel libXtst-devel
 2. Download
 ```bash
 wget https://github.com/BambooEngine/ibus-bamboo/archive/master.zip -O ibus-bamboo.zip
+unzip ibus-bamboo.zip
 
 # hoặc clone từ github:
 git clone https://github.com/BambooEngine/ibus-bamboo.git
