@@ -1,5 +1,5 @@
 Các vấn đề thường gặp
-  * [Tại sao không gõ được tiếng Việt trong ứng dụng snap?](Tại-sao-không-gõ-được-tiếng-Việt-trong-ứng-dụng-snap%3F)
+  * [Tại sao không gõ được tiếng Việt trong ứng dụng snap/flatpak?](Tại-sao-không-gõ-được-tiếng-Việt-trong-ứng-dụng-snap%3F)
   * [Gõ "ư" bằng cách gõ "w" hoặc "\]"](https://github.com/BambooEngine/ibus-bamboo/wiki/Gõ-"ư"-bằng-cách-gõ-"w"-hoặc-"%5D")
   * [Gặp vấn đề với "Tự định nghĩa kiểu gõ"?](https://github.com/BambooEngine/ibus-bamboo/issues/86)
   * [Tôi muốn sửa dấu của từ bất kì trong văn bản giống như LabanKey?](https://github.com/BambooEngine/ibus-bamboo/wiki/T%C3%B4i-mu%E1%BB%91n-s%E1%BB%ADa-d%E1%BA%A5u-c%E1%BB%A7a-t%E1%BB%AB-b%E1%BA%A5t-k%C3%AC-trong-v%C4%83n-b%E1%BA%A3n-gi%E1%BB%91ng-nh%C6%B0-LabanKey%3F)
