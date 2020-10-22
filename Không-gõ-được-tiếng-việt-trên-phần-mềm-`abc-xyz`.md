@@ -47,6 +47,10 @@ export QT4_IM_MODULE=ibus
 # Dành cho những phần mềm dùng thư viện đồ họa clutter
 export CLUTTER_IM_MODULE=ibus
 ```
+hoặc chạy lệnh sau
+```
+im-config -n ibus
+```
 
 Việc cài đặt trên chỉ có hiệu lực cho người dùng hiện tại, nếu muốn cài đặt cho toàn bộ hệ thống hãy để những dòng trên vào file `/etc/bash.bashrc` và `/etc/profile`. 
 
