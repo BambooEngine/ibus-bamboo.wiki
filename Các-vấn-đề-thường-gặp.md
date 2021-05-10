@@ -6,4 +6,5 @@ Các vấn đề thường gặp
   * [Tại sao không gõ được tiếng Việt trong ứng dụng snap/flatpak?](Tại-sao-không-gõ-được-tiếng-Việt-trong-ứng-dụng-snap%3F)
   * [Không gõ được tiếng việt trong phần mềm abc xyz?](https://github.com/BambooEngine/ibus-bamboo/wiki/Kh%C3%B4ng-g%C3%B5-%C4%91%C6%B0%E1%BB%A3c-ti%E1%BA%BFng-vi%E1%BB%87t-tr%C3%AAn-ph%E1%BA%A7n-m%E1%BB%81m-%60abc-xyz%60)
   * [IBus không tự khởi động cùng hệ điều hành?](https://github.com/BambooEngine/ibus-bamboo/issues/180)
+  * [Không mở được bảng gõ tắt](https://github.com/BambooEngine/ibus-bamboo/issues/215)
   * [Chuyển đổi bộ gõ tự động trong VIM](https://github.com/BambooEngine/ibus-bamboo/wiki/S%E1%BB%AD-d%E1%BB%A5ng-ibus-bamboo-v%E1%BB%9Bi-Vim.)
