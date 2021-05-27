@@ -1,18 +1,19 @@
 1. Cài đặt các gói phụ thuộc
 - make 
 - golang
+- libgtk-3-dev
 - libx11-dev
 - libxtst-dev
 
 ```bash
 # Debian/Ubuntu:
-sudo apt install make golang libx11-dev libxtst-dev
+sudo apt install make golang libx11-dev libxtst-dev libgtk-3-dev
 
 # Fedora, CentOS,...
-sudo yum install make go libX11-devel libXtst-devel
+sudo yum install make go libX11-devel libXtst-devel gtk3-devel
 
 # openSUSE Tumbleweed
-sudo zypper install make go libX11-devel libXtst-devel
+sudo zypper install make go libX11-devel libXtst-devel gtk3-devel
 
 ```
 2. Download
