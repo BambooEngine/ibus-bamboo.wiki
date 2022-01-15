@@ -7,7 +7,7 @@
 
 ```bash
 # Debian/Ubuntu:
-sudo apt install make golang libx11-dev libxtst-dev libgtk-3-dev
+sudo apt-get install make golang libx11-dev libxtst-dev libgtk-3-dev
 
 # Fedora, CentOS,...
 sudo yum install make go libX11-devel libXtst-devel gtk3-devel
