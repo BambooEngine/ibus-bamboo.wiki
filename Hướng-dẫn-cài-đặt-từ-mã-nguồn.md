@@ -1,5 +1,5 @@
 1. Cài đặt các gói phụ thuộc
-- make 
+- make
 - golang
 - libgtk-3-dev
 - libx11-dev
@@ -16,7 +16,7 @@ sudo yum install make go libX11-devel libXtst-devel gtk3-devel
 sudo zypper install make go libX11-devel libXtst-devel gtk3-devel
 
 # FreeBSD
-sudo pkg install gmake go libX11 libXtst gtk3 
+sudo pkg install gmake go gcc pkgconf libX11 libXtst gtk3 gcc
 ```
 2. Download
 ```bash
@@ -35,7 +35,7 @@ sudo make install
 ibus restart
 ```
 
-*Lưu ý:* để build dành FreeBSD. Hãy xóa comment ở mục FreeBSD trong Makefile
+*Lưu ý:* để build dành FreeBSD. Hãy xóa các comment ở mục FreeBSD trong Makefile
 
 ```make
 # FreeBSD
@@ -43,6 +43,15 @@ PREFIX=/usr/local
 engine_xml=freebsd/$(engine_name).xml
 CGO_CFLAGS="-O2 -g -I/usr/local/include -std=gnu99"
 CGO_LDFLAGS="-O2 -g -L/usr/local/lib -lX11 -lXtst -pthread"
+```
+
+Sau đó build & install
+```bash
+cd ibus-bamboo
+sudo gmake install
+
+# Restart ibus
+ibus restart
 ```
 
 Gỡ cài đặt
