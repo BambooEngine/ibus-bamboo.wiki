@@ -15,6 +15,8 @@ sudo yum install make go libX11-devel libXtst-devel gtk3-devel
 # openSUSE Tumbleweed
 sudo zypper install make go libX11-devel libXtst-devel gtk3-devel
 
+# FreeBSD
+sudo pkg install gmake go libX11 libXtst gtk3 
 ```
 2. Download
 ```bash
@@ -33,7 +35,17 @@ sudo make install
 ibus restart
 ```
 
-Gỡ cài đặt:
+*Lưu ý:* để build dành FreeBSD. Hãy xóa comment ở mục FreeBSD trong Makefile
+
+```make
+# FreeBSD
+PREFIX=/usr/local
+engine_xml=freebsd/$(engine_name).xml
+CGO_CFLAGS="-O2 -g -I/usr/local/include -std=gnu99"
+CGO_LDFLAGS="-O2 -g -L/usr/local/lib -lX11 -lXtst -pthread"
+```
+
+Gỡ cài đặt
 ======
 ```bash
 sudo make uninstall
