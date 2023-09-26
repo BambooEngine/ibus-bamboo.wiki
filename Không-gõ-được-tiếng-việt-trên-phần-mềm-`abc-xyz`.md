@@ -36,7 +36,7 @@ QT4_IM_MODULE=xim
 CLUTTER_IM_MODULE=xim
 ```
 
-Việc cài đặt biến môi trường là để đảm bảo các phần mềm khác sẽ sử dụng ibus. Để cài đặt các bạn thêm những dòng sau vào trong file `/etc/environment`:
+Việc cài đặt biến môi trường là để đảm bảo các phần mềm khác sẽ sử dụng ibus. Để cài đặt các bạn chạy lệnh `im-config -n ibus` hoặc thêm những dòng sau vào trong file `/etc/environment`:
 
 ```sh
 GTK_IM_MODULE=ibus
@@ -47,10 +47,6 @@ QT4_IM_MODULE=ibus
 # Dành cho những phần mềm dùng thư viện đồ họa clutter/OpenGL
 CLUTTER_IM_MODULE=ibus
 GLFW_IM_MODULE=ibus
-```
-hoặc chạy lệnh sau
-```
-im-config -n ibus
 ```
 
 Sau khi thực hiện thay đổi, bạn cần thoát đăng nhập và vào lại để thay đổi có hiệu lực.
