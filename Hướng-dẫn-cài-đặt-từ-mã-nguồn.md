@@ -9,7 +9,10 @@
 # Debian/Ubuntu:
 sudo apt-get install make golang libx11-dev libxtst-dev libgtk-3-dev
 
-# Fedora, CentOS,...
+# Fedora
+sudo dnf install make go libX11-devel libXtst-devel gtk3-devel
+
+# CentOS, RHEL, ...
 sudo yum install make go libX11-devel libXtst-devel gtk3-devel
 
 # openSUSE Tumbleweed
