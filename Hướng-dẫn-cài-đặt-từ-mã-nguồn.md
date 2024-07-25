@@ -19,7 +19,7 @@ sudo yum install make go libX11-devel libXtst-devel gtk3-devel
 sudo zypper install make go libX11-devel libXtst-devel gtk3-devel
 
 # FreeBSD
-sudo pkg install gmake go gcc pkgconf libX11 libXtst gtk3
+sudo pkg install gmake go gcc pkgconf libX11 libXtst gtk3 bash
 ```
 2. Download
 ```bash
