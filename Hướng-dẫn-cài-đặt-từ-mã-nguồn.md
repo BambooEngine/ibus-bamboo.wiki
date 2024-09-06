@@ -40,17 +40,19 @@ ibus restart
 
 *Lưu ý:* để build dành FreeBSD. Hãy xóa các comment ở mục FreeBSD trong Makefile
 
-```make
-# FreeBSD
-PREFIX=/usr/local
-CGO_CFLAGS="-O2 -g -I/usr/local/include -std=gnu99"
-CGO_LDFLAGS="-O2 -g -L/usr/local/lib -lX11 -lXtst -pthread"
-```
-
 Sau đó build & install
 ```bash
 cd ibus-bamboo
-sudo gmake install
+sudo gmake PREFIX=/usr install
+
+# Restart ibus
+ibus restart
+```
+
+Nếu bạn sử dụng FreeBSD hãy sử câu lênh sau
+```bash
+cd ibus-bamboo
+sudo gmake PREFIX=/usr/local install
 
 # Restart ibus
 ibus restart
