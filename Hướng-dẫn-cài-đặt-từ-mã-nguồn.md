@@ -34,7 +34,7 @@ git clone https://github.com/BambooEngine/ibus-bamboo.git
 **Linux**
 ```bash
 cd ibus-bamboo
-sudo make install
+sudo make install PREFIX=/usr
 
 # Restart ibus
 ibus restart
@@ -42,7 +42,7 @@ ibus restart
 **FreeBSD**
 ```bash
 cd ibus-bamboo
-sudo gmake PREFIX=/usr/local install
+sudo gmake install PREFIX=/usr/local
 
 # Restart ibus
 ibus restart
@@ -50,7 +50,14 @@ ibus restart
 
 Gỡ cài đặt
 ======
+**Linux**
 ```bash
-sudo make uninstall
+sudo make uninstall PREFIX=/usr
+ibus restart
+```
+
+**FreeBSD**
+```bash
+sudo gmake uninstall PREFIX=/usr/local
 ibus restart
 ```
