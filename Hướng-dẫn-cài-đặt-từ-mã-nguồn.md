@@ -42,15 +42,6 @@ ibus restart
 **FreeBSD**
 ```bash
 cd ibus-bamboo
-sudo gmake PREFIX=/usr install
-
-# Restart ibus
-ibus restart
-```
-
-Nếu bạn sử dụng FreeBSD hãy sử câu lệnh sau
-```bash
-cd ibus-bamboo
 sudo gmake PREFIX=/usr/local install
 
 # Restart ibus
