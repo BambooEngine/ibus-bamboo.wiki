@@ -30,6 +30,8 @@ unzip ibus-bamboo.zip
 git clone https://github.com/BambooEngine/ibus-bamboo.git
 ```
 3. Build & install
+
+**Linux**
 ```bash
 cd ibus-bamboo
 sudo make install
@@ -37,10 +39,7 @@ sudo make install
 # Restart ibus
 ibus restart
 ```
-
-*Lưu ý:* để build dành FreeBSD. Hãy xóa các comment ở mục FreeBSD trong Makefile
-
-Sau đó build & install
+**FreeBSD**
 ```bash
 cd ibus-bamboo
 sudo gmake PREFIX=/usr install
@@ -49,7 +48,7 @@ sudo gmake PREFIX=/usr install
 ibus restart
 ```
 
-Nếu bạn sử dụng FreeBSD hãy sử câu lênh sau
+Nếu bạn sử dụng FreeBSD hãy sử câu lệnh sau
 ```bash
 cd ibus-bamboo
 sudo gmake PREFIX=/usr/local install
