@@ -13,6 +13,13 @@ Nếu `ibus` chưa được khởi động thì sẽ có một bảng hiện ra 
 
 Nếu vấn đề vẫn chưa được xử lý, xem tiếp bước sau.
 
+### Kiểm tra các gói phụ thuộc
+Hãy chạy lệnh sau để chắc chắc rằng các gói phụ thuộc đã cài đặt đầy đủ:
+```sh
+sudo apt install ibus-gtk ibus-gtk3 ibus-gtk4
+```
+Sau khi cài đặt, bạn cần thoát đăng nhập và vào lại để thay đổi có hiệu lực.
+
 ### Chuyển sang chế độ gõ khác
 Điểm khác biệt giữa `ibus-bamboo` và các bộ gõ khác là `ibus-bamboo` cung cấp nhiều chế độ gõ khác nhau (tránh nhầm lẫn **chế độ gõ** với **kiểu gõ**, các kiểu gõ bao gồm `telex`, `vni`, ...). Một số phần mềm có thể hoạt động tốt ở chế độ gõ này nhưng không hoạt động trong chế độ gõ khác.
 
