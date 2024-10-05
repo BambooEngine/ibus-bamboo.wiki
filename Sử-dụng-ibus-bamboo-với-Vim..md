@@ -2,6 +2,7 @@ Các bạn dùng Vim mà bật bộ gõ tiếng Việt chắc cũng sẽ gặp n
 - Bật bộ gõ khi vào insert mode.
 - Tắt bộ gõ khi thoát insert mode.
 - Bật bộ gõ khi tìm kiếm, tắt bộ gõ khi tìm kiếm xong
+
 Vim
 ```viml
 function! IBusOff()
