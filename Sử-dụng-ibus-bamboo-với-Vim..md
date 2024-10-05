@@ -2,7 +2,7 @@ Các bạn dùng Vim mà bật bộ gõ tiếng Việt chắc cũng sẽ gặp n
 - Bật bộ gõ khi vào insert mode.
 - Tắt bộ gõ khi thoát insert mode.
 - Bật bộ gõ khi tìm kiếm, tắt bộ gõ khi tìm kiếm xong
-
+Vim
 ```viml
 function! IBusOff()
   " Lưu engine hiện tại
@@ -27,6 +27,57 @@ augroup IBusHandler
     autocmd InsertLeave * call IBusOff()
 augroup END
 call IBusOff()
+```
+NeoVim
+```lua
+local ibus_prev_engine = nil
+
+function IBusOff()
+  -- Lưu engine hiện tại
+  ibus_prev_engine = vim.fn.system('ibus engine')
+  -- Chuyển sang engine tiếng Anh
+  vim.cmd('silent !ibus engine xkb:us::eng')
+end
+
+function IBusOn()
+  local current_engine = vim.fn.system('ibus engine')
+  -- Nếu engine được set là tiếng Anh thì giữ nguyên,
+  -- Nếu là Bamboo thì chuyển về lại Bamboo
+  if not string.match(current_engine, 'xkb:us::eng') then
+    ibus_prev_engine = current_engine
+  end
+  -- Khôi phục lại engine
+  vim.cmd('silent !ibus engine ' .. ibus_prev_engine)
+end
+
+vim.api.nvim_create_augroup("IBusHandler", { clear = true })
+
+vim.api.nvim_create_autocmd({ "CmdlineEnter" }, {
+  pattern = "[/?]",
+  callback = function() IBusOn() end,
+  group = "IBusHandler"
+})
+
+vim.api.nvim_create_autocmd({ "CmdlineLeave" }, {
+  pattern = "[/?]",
+  callback = function() IBusOff() end,
+  group = "IBusHandler"
+})
+
+vim.api.nvim_create_autocmd({ "InsertEnter" }, {
+  pattern = "*",
+  callback = function() IBusOn() end,
+  group = "IBusHandler"
+})
+
+vim.api.nvim_create_autocmd({ "InsertLeave" }, {
+  pattern = "*",
+  callback = function() IBusOff() end,
+  group = "IBusHandler"
+})
+
+-- Call IBusOff initially
+IBusOff()
 ```
 
 **Lưu ý:**
