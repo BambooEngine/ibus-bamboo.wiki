@@ -19,7 +19,7 @@ sudo yum install make go libX11-devel libXtst-devel gtk3-devel
 sudo zypper install make go libX11-devel libXtst-devel gtk3-devel
 
 # FreeBSD
-sudo pkg install gmake go gcc pkgconf libX11 libXtst gtk3 bash
+sudo/doas pkg install go pkgconf libX11 libXtst gtk3 bash
 ```
 2. Download
 ```bash
@@ -42,7 +42,7 @@ ibus restart
 **FreeBSD**
 ```bash
 cd ibus-bamboo
-sudo gmake install PREFIX=/usr/local
+sudo make install PREFIX=/usr/local
 
 # Restart ibus
 ibus restart
@@ -58,6 +58,6 @@ ibus restart
 
 **FreeBSD**
 ```bash
-sudo gmake uninstall PREFIX=/usr/local
+sudo make uninstall PREFIX=/usr/local
 ibus restart
 ```
